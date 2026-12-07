@@ -141,8 +141,8 @@
 #### 🎯 Project
 <!-- - 담다 - AI 감정분석 일기 서비스 기획•디자인•개발 <sub> (25.02 ~) </sub> -->
 - knot - AI 기반 회의 문서화 및 검색 서비스 <a href="https://knoted.kr">WEB </a> <sub> (26.08 ~) </sub>
-- 팀매니저 - 팀프로젝트 관리 서비스 개발 <a href="https://www.teammanagers.kr">WEB </a> <sub> (25.01 ~) </sub>
-- 한자리 - 교내 동아리•학회 통합 플랫폼 개발 <a href="https://hanjari.site">PWA </a> <sub> (25.01 ~) [MAU 1,700명 달성]</sub>
+- 팀매니저 - 팀프로젝트 관리 서비스 개발 <sub> (25.01 ~) </sub>
+- 한자리 - 교내 동아리•학회 통합 플랫폼 개발  <sub> (25.01 ~) [MAU 1,700명 달성]</sub>
 - OUCH! - 외국인을 위한 의료지원 플랫폼 개발 <sub> (25.03 ~ 25.06) </sub>
 - 멋쟁이사자처럼 - 공식 홈페이지 개발 <a href="https://ericalion.vercel.app/">WEB </a> <sub> (25.01 ~ 25.04) </sub>
 - FAll:ing - 가을축제 웹 애플리케이션 개발 <a href="https://falling-erica.web.app">PWA </a> <sub> (24.09 ~ 24.10) [누적 사용자 2,600명 달성] </sub>
